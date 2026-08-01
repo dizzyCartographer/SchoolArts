@@ -1,0 +1,7 @@
+{
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/api/auth/:rest*", "destination": "/api/auth" },
+    { "source": "/((?!api).*)", "destination": "/index.html" }
+  ]
+}

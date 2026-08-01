@@ -1,0 +1,16 @@
+{
+  "name": "schoolarts",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Migrations + ops shell for SchoolArts. The app lives in web/.",
+  "scripts": {
+    "db:migrate": "dbmate --migrations-dir db/migrations up",
+    "db:rollback": "dbmate --migrations-dir db/migrations rollback",
+    "db:status": "dbmate --migrations-dir db/migrations status",
+    "db:seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.0"
+  }
+}
