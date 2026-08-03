@@ -6,3 +6,7 @@ dist/
 .vercel
 .DS_Store
 *.tsbuildinfo
+.claude/
+
+# macOS/iCloud duplicate artifacts ("App 2.tsx")
+* [0-9].*
